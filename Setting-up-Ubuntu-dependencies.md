@@ -1,6 +1,6 @@
 This is a rough guide for going from an ubuntu install to getting spikegrid running
 
-commands like `this` or
+commands like or
 
     this
 
@@ -75,6 +75,8 @@ To check everything works, access the directory
 now compile
 
     make
+
+This may give a menu to choose a config file.  A safe bet is to pick `config/paramatersJOHN-travelling.h` as a default.
 
 and run
 
