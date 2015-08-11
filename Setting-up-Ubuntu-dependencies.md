@@ -23,6 +23,8 @@ If your install is in a virtualmachine, it might be helpful to install the guest
 
 #git setup
 
+This section is based on a guide by Romesh
+
 ## Initial setup
 
 If you have not added your SSH key to GitHub, follow these instructions to do this now:
