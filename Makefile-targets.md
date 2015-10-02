@@ -1,3 +1,37 @@
 ##A guide to some of the makefile targets in Spikegrid:
 
 ### `make`
+
+Will create the base binary
+
+### `make clean`
+
+Will remove all compiled binaries.  Can be useful if you get weird compile errors
+
+### `make conductance.mexa64`
+
+Will produce a binary that matlab can use.  Once this is done, the function `conductance` will exist in any MATLAB instance that is open in the directory
+
+### `make debug`
+
+Unoptimised build.  Useful for debugging
+
+### `make TEST` 
+
+compile against a standard config file and test output.  Always run this if you change the core code
+
+### `make docs`
+
+produce doxygen documentation
+
+### `make yossarian.csh`
+
+produce a file for qsub.  This is based on the sweep parameters for your config file.
+
+### `make submit`
+
+Do everything to submit a job to yossarian
+
+###other targets
+
+mostly internal - probably don't need to call directly
