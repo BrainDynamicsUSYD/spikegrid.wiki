@@ -8,9 +8,13 @@ Will create the base binary
 
 Will remove all compiled binaries.  Can be useful if you get weird compile errors
 
-### `make conductance.mexa64`
+### `make matlab`
 
 Will produce a binary that matlab can use.  Once this is done, the function `conductance` will exist in any MATLAB instance that is open in the directory
+
+### `make run`
+
+Compile and run the binary in one step
 
 ### `make debug`
 
