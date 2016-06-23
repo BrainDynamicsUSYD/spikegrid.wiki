@@ -26,6 +26,8 @@ Unoptimised build.  Useful for debugging
 
 compile against a standard config file and test output.  Always run this if you change the core code
 
+This has some issues at the moment that need to be fixed
+
 ### `make docs`
 
 produce doxygen documentation
