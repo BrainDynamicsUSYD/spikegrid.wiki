@@ -1,13 +1,7 @@
 ### Output Methods (`.method`):
 
-An enum with these values:
+see detailed documentation here: https://github.com/BrainDynamicsUSYD/spikegrid/wiki/Output-Types
 
-- **PICTURE** A sequence of PNG images.  These outputs use the MATLAB jet color map, with maximum and minimum values of the color axis defined in the code.  Hopefully these definitions are correct.
-- **TEXT** Comma separated values.  One line / time the output function is called
-- **CONSOLE** Output a picture to the console (not particularly useful, but a cool effect)
-- **SPIKES** Special output format for spikes as text
-- **VIDEO** Output video with one frame / time the output function is called
-- **GUI** Make the output visible when running the code.  Suppress this with `-n` as a command line argument
 
 ###What will be output (`.Output`)
 
