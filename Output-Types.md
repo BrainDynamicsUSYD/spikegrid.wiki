@@ -21,7 +21,3 @@ Create a video (basically just glues the PNG files together for you, but much ea
 ##Gui
 
 Enable live viewing of the output - format similar to Picture/video
-
-##Manyfiles
-
-Like text but use lots of files.
