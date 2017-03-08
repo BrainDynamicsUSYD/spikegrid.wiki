@@ -14,3 +14,7 @@ The config file you are using is stored in `whichparam.h`.  This file also does 
 The easiest way to pick a new config is to remove this file (if it exists) and re-run `make`.
 
 As part of the build process, you will get a shell based interactive window that allows you to pick the file which you will use as a config file.
+
+
+Reproducing published results
+=============================
