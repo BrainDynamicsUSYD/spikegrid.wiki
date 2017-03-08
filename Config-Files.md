@@ -21,13 +21,16 @@ Reproducing published results
 
 Outlined below are some published papers which used this model, along with their requisite config files - this will give the raw output but not post-simulation analysis.
 
-1) Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605.
+_1) Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605._
 
 Config with non-dimensionalized units: parametersADAM-jneuro_LIF.h
+
 Config with biological units: parametersADAM-jneuro_LIF_biol.h
 
-2) Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review.
+_2) Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review._
 
 Config with non-dimensionalized units: parametersADAM-LIF30.h
+
 Config with biological units: parametersADAM-LIF30-biol.h 
+
 For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure).
