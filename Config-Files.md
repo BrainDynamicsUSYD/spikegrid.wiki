@@ -21,13 +21,6 @@ Reproducing published results
 
 Outlined below are some published papers which used this model, along with their requisite config files - this will give the raw output but not post-simulation analysis.
 
-1) config/parametersADAM-jneuro_LIF.h Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605._
+1) config/parametersADAM-jneuro_LIF.h: _Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605._
 
-2) config/parametersADAM-LIF30.h: _Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review._
-
-
-Config with biological units: config/parametersADAM-LIF30-biol.h
-
-For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure).
-
-For biological units, certain hard-coded parts of the model need to be altered, namely
+2) config/parametersADAM-LIF30.h: _Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review._ For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure).
