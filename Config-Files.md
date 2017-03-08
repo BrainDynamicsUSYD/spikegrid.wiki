@@ -25,12 +25,10 @@ _1) Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dy
 
 Config with non-dimensionalized units: config/parametersADAM-jneuro_LIF.h
 
-Config with biological units: config/parametersADAM-jneuro_LIF_biol.h
 
 _2) Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review._
 
 Config with non-dimensionalized units: config/parametersADAM-LIF30.h
 
-Config with biological units: config/parametersADAM-LIF30-biol.h 
 
 For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure).
