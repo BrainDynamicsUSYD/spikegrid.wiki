@@ -16,7 +16,7 @@ controls the dynamics of a neuron, the different voltages etc.
 
 control dynamics of these things - see the (to be written) wiki articles on these for more info.
 
-###skip
+### skip
 
 Controls which neurons in a layer are active.
 
