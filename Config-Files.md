@@ -23,6 +23,6 @@ Outlined below are some published papers which used this model, along with their
 
 1) `config/parametersADAM-jneuro_LIF.h`: Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605.
 
-2) `config/parametersADAM-LIF30.h`: Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Neurosci, Under Review. _For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure)._
+2) `config/parametersADAM-LIF30.h`: Adam Keane and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Royal Soc. Interface. Under Review. _For calculating Fig. 1, recording Delays of 50 instead of 20 are used in both of the above configs - see Features structure)._
 
 Note that these parameter files use semi-non-dimensionalized units (only voltage in mV and time in ms included). While the biological parameter files also are included (with the biol suffix) they currently require additional hard-coded changes in the code to work. 
