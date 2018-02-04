@@ -26,3 +26,5 @@ Using `config/parametersADAM-LIF30.h` generates the raw output from which all fi
 Using `config/parametersADAM-mexhat.h` gives the raw output for Supplementary Figure 1.
 
 Note that these parameter files use semi-non-dimensionalized units (only voltage in mV and time in ms included), which are then converted in post-analysis of simulation outputs. Files for some post-analysis of ref. (2) are included in "response" folder.
+
+The raw output can be converted into MATLAB output of membrane potential, spike times and conductances using ``txt2mat.m'' in the _Analysis_ folder; this output can in turn be visualized using ``showdynamics.m'' 
