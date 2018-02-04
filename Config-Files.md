@@ -19,12 +19,10 @@ As part of the build process, you will get a shell based interactive window that
 Reproducing published results
 =============================
 
-Outlined below are some published papers which used this model, along with their requisite config files - this will give the raw output but not post-simulation analysis.
+Adam Keane, James Henderson and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Royal Soc. Interface. Under Review.
 
-1) Adam Keane and Pulin Gong. Propagating waves can explain irregular neural dynamics (2015). J. Neurosci, vol. 35, pp. 1591-1605. Use `config/parametersADAM-jneuro_LIF.h`: 
+Using `config/parametersADAM-LIF30.h` generates the raw output from which all figures in the main manuscript are derived. _Note that for calculating Fig. 1d, recording Delays of 50 instead of 20 are used; this is for computational convenience - see Features structure_
 
-2) Adam Keane, James Henderson and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Royal Soc. Interface. Under Review.
-`config/parametersADAM-LIF30.h`: Used for the model described in the main manuscript, from which all Figures are derived. Note that for calculating Fig. 1d, recording Delays of 50 instead of 20 are used; this is for computational convenience - see Features structure_
-`config/parametersADAM-mexhat.h`: Used for calculating Supplementary Figure 1 only.
+Using `config/parametersADAM-mexhat.h` gives the raw output for Supplementary Figure 1.
 
 Note that these parameter files use semi-non-dimensionalized units (only voltage in mV and time in ms included), which are then converted in post-analysis of simulation outputs. Files for some post-analysis of ref. (2) are included in "response" folder.
