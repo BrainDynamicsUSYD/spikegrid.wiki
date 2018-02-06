@@ -21,7 +21,7 @@ Reproducing published results
 
 **_Adam Keane, James Henderson and Pulin Gong. Mechanisms underlying dynamical cortical responses to external stimuli (2017). J. Royal Soc. Interface. Under Review_**
 
-Using `config/parametersADAM-LIF30.h` generates the raw output from which all figures in the main manuscript are derived. Note that for calculating Fig. 1d, recording Delays of 50 instead of 20 are used; this is for computational convenience - see Features structure.
+Using `config/parametersADAM-LIF30.h` generates the raw output from which all figures in the main manuscript are derived. 
 
 Using `config/parametersADAM-mexhat.h` gives the raw output for Supplementary Figure 1.
 
