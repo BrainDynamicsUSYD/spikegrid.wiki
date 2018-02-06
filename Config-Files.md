@@ -23,6 +23,4 @@ Reproducing published results
 
 Using `config/parametersADAM-LIF30.h` generates the raw output from which all figures in the main manuscript are derived. 
 
-Using `config/parametersADAM-mexhat.h` gives the raw output for Supplementary Figure 1.
-
 Note that these parameter files use semi-non-dimensionalized units (only voltage in mV and time in ms included), which are then converted in post-analysis of simulation outputs. 
